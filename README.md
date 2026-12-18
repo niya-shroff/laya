@@ -71,3 +71,5 @@ print(out["answers"]["churn_risk"]["noul"])   # probability the answer is yes
 - **Downstream Projects:**
   - **ONUS (`with others/onus` on `feature/demo`):** Pre-meetup safety/chat triage, post-meetup survey distillation, and `LayaCoordinatorAI` via `LAYA_SERVE_URL` sidecar (`docs/laya-integration.md`).
   - **PRISM (`prism` on `main`):** Fast text-only creative brief triage (`LayaTextEngine`), `Arch E` `"gold"` soft-label distillation (`laya_distill.py`), and `label=<class>; ` positive-control checks (`positive_control.py`).
+
+![laya_exp Experiment 1 Summary](docs/screenshots/exp1-results.png)
