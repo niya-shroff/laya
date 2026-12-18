@@ -63,3 +63,11 @@ print(ans["unbound"])            # False: the state looks like something it has 
 print(ans["route"])              # "auto"; "review" when the engine abstains or the set holds more than one
 print(out["answers"]["churn_risk"]["noul"])   # probability the answer is yes
 ```
+
+## Experiment 1 Verified Results & Downstream Integrations
+
+- **Zero-Shot `convaiinnovations/laya-typed-decisions` ([data/results/one/results.json](data/results/one/results.json)):** Single-pass inference (`input_tokens: 218`, `output_tokens: 0`) on support triage returned `department = "billing"` (`0.8074`), `urgency = 1.8319` (`2: 0.8494`), and `churn_risk = 0.6661`.
+- **Dry-Run & Small-Data Recipe ([data/results/dry_run.txt](data/results/dry_run.txt)):** `40` rows (`120` items) with `10%` calibration split leaves `108` training items. For `< 100` rows, override the default `8 x 8` batch to `--micro-batch 4 --grad-accum 4 --epochs 12` (or `TrainConfig(calib_frac=0.0)`), and defer gating on `answer_confidence` until 200+ labeled rows exist.
+- **Downstream Projects:**
+  - **ONUS (`with others/onus` on `feature/demo`):** Pre-meetup safety/chat triage, post-meetup survey distillation, and `LayaCoordinatorAI` via `LAYA_SERVE_URL` sidecar (`docs/laya-integration.md`).
+  - **PRISM (`prism` on `main`):** Fast text-only creative brief triage (`LayaTextEngine`), `Arch E` `"gold"` soft-label distillation (`laya_distill.py`), and `label=<class>; ` positive-control checks (`positive_control.py`).
