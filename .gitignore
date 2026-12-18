@@ -1,0 +1,27 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+
+# Laya training & evaluation artifacts
+artifacts/
+exp1_train.jsonl
+exp1_eval.jsonl
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# macOS & editors
+.DS_Store
+.vscode/
+.idea/

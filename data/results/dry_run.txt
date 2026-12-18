@@ -1,0 +1,2 @@
+dry-run: 40 rows read, 120 valid items, skipped: {}
+dry-run: optimizer budget: 108 train item(s), effective batch up to 64 (micro_batch 8 x grad_accum 8), 8 optimizer updates over 4 epoch(s)

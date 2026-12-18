@@ -1,0 +1,56 @@
+{
+  "model": "laya-rl-agent",
+  "answers": {
+    "department": {
+      "type": "choice",
+      "choice": "billing",
+      "probabilities": {
+        "billing": 0.8074,
+        "technical": 0.061,
+        "sales": 0.057,
+        "account": 0.0746
+      },
+      "confidence": 0.4948,
+      "answer_confidence": 0.8074,
+      "action": {
+        "act_probability": 1.0
+      }
+    },
+    "urgency": {
+      "type": "score",
+      "score": 1.8319,
+      "legend": {
+        "0": "can wait",
+        "1": "this week",
+        "2": "today"
+      },
+      "probabilities": {
+        "0": 0.0176,
+        "1": 0.133,
+        "2": 0.8494
+      },
+      "confidence": 0.565,
+      "answer_confidence": 0.8494,
+      "action": {
+        "act_probability": 1.0
+      }
+    },
+    "churn_risk": {
+      "type": "noul",
+      "noul": 0.6661,
+      "confidence": 0.6661,
+      "answer_confidence": 0.6661,
+      "action": {
+        "act_probability": 1.0
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 218,
+    "output_tokens": 0,
+    "state_tokens": 25,
+    "state_tokens_dropped": 0,
+    "truncated": false,
+    "truncated_questions": []
+  }
+}
